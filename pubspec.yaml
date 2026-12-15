@@ -1,0 +1,27 @@
+name: gps_locator
+description: GPS Locator & Map (OpenStreetMap) - Developed by CHUM SAMPHEA
+publish_to: 'none'
+version: 2.0.0+2
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  geolocator: ^13.0.2
+  flutter_map: ^7.0.2
+  latlong2: ^0.9.1
+  path_provider: ^2.1.4
+  share_plus: ^10.1.0
+  shared_preferences: ^2.3.3
+  image_picker: ^1.1.2
+  archive: ^3.6.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
